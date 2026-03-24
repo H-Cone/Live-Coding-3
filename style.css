@@ -1,0 +1,154 @@
+*{
+    font-family: "Space Grotesk", sans-serif;
+}
+
+#btn:hover{
+    background-color: rgb(227, 26, 26);
+}
+
+#btn{
+    border: none;
+    padding: 3px 8px;
+}
+
+#list li a{
+    color: black;
+    font-weight: 500;
+}
+
+#list li a:hover{
+    color: #08aff0;
+}
+
+#header{
+    font-size: 87px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+#text{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+#hero-img{
+    position: relative;
+    transform: rotate(330deg);
+    width: 150%;
+    margin-top: 50px;
+    right: 100px;
+    animation-name: hero-img;
+    animation-duration: .3s;
+    transition: all .2s;
+}
+
+#hero-img:hover{
+    transform: scale(.95);
+    /* transform: rotate(330deg); */
+}
+
+/* @keyframes hero-img {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}  */
+
+#hero-section{
+    display: flex;
+}
+
+#card-header{
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#card-section{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 80px;
+    gap: 50px;
+}
+
+#items{
+    border: none;
+}
+
+#card-section h5{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+#card-section img{
+    transform: rotate(345deg);
+}
+
+#card-section p{
+    color: #067ab8;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#card-section button{
+    padding: 10px;
+    background-color: white;
+}
+
+#card-section2{
+    padding: 50px;
+    display: flex;
+}
+
+#items2{
+    flex-basis: 10%;
+}
+
+#items1 p{
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+#items1 h1{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#items1 h1 span{
+    color: #067ab8;
+    font-size: 60px;
+}
+
+#items2{
+    padding: 0px 40px;
+}
+
+#items2 img{
+    width: 600px;
+    height: 450px;
+}
+
+#review h1 {
+    font-size: 50px;
+    text-align: center;
+}
+
+#review h1 span{
+    color: #067ab8;
+}
+
+#review img{
+    height: 150px;
+    border-radius: 50%;
+    position: relative;
+    left: 30px;
+}
+
+
+#review p{
+    font-size: 25px;
+    text-align: center;
+    line-height: 1.2;
+}
